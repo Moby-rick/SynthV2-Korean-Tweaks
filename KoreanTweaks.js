@@ -1196,3 +1196,10 @@ function getSidePanelSectionState() {
         ]
     };
 }
+
+function main() {
+  // Get the current selection, scope (group reference) and its target group.
+  var selection = SV.getMainEditor().getSelection();
+  var selectedNotes = selection.getSelectedNotes();
+  tweakKorean(selectedNotes);
+}
